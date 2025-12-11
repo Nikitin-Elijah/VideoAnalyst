@@ -1,0 +1,9 @@
+# virtual environment
+venv/
+.idea/
+*.pyc
+.env
+.venv
+
+# data
+videos.json
