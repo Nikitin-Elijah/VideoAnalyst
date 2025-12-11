@@ -31,6 +31,7 @@ async def echo_handler(message: Message) -> None:
             instructions=INSTRUCTIONS
         )
         response = ai_client.get_response(request=message.text)
+        logger.info(f"Сформированный SQL запрос: {response}")
         result = await execute_sql(sql_query=response)
         if result is None:
             await message.answer("Сожалею, но я не могу выполнить этот запрос")
